@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:comb_enrollment_app/Business/Authentication/authentication.dart';
-import 'package:comb_enrollment_app/constants.dart';
+import 'package:generic_flutter_keycloak_integration/Business/Authentication/authentication.dart';
+import 'package:generic_flutter_keycloak_integration/constants.dart';
 import 'package:logger/logger.dart';
 import 'package:openid_client/openid_client.dart';
 import 'package:shared_preferences/shared_preferences.dart';
